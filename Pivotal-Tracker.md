@@ -4,7 +4,7 @@ Pivotal Tracker is a straightforward project-planning tool that helps software d
 
 Pivotal Tracker encourages a practical agile software development process, as pioneered by Pivotal Labs.
 
-(Description Cite:[description](https://www.pivotaltracker.com/help/articles/quick_start/))
+(Description Cite:[Pivotal Tracker About](https://www.pivotaltracker.com/help/articles/quick_start/))
 
 Here is the link to our pivotal tracker for the project.
 
